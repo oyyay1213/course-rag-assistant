@@ -1,0 +1,13 @@
+CourseRAG (course-rag-assistant)
+Copyright 2026 Cao Jiangtao (曹江涛)
+
+This project is an independent implementation whose architecture design
+(RAG pipeline, hybrid retrieval, OpenAI-compatible model access, YAML-based
+configuration) was inspired by the open-source project:
+
+    Langchain-Chatchat (formerly Langchain-ChatGLM)
+    https://github.com/chatchat-space/Langchain-Chatchat
+    Licensed under the Apache License, Version 2.0
+
+No source code was copied from Langchain-Chatchat. This NOTICE is included
+to credit the original project for its design ideas.

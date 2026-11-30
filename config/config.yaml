@@ -1,0 +1,42 @@
+# CourseRAG 全局配置
+# 环境变量可覆盖：OPENAI_API_KEY / OPENAI_BASE_URL / LLM_MODEL / EMBEDDING_MODEL
+
+llm:
+  # 任意 OpenAI 兼容接口均可（SiliconFlow / DashScope / Ollama / OpenAI 等）
+  base_url: https://api.siliconflow.cn/v1
+  model: Qwen/Qwen2.5-7B-Instruct
+  temperature: 0.2
+  max_tokens: 1024
+
+embedding:
+  model: BAAI/bge-m3
+  batch_size: 16
+
+chunking:
+  chunk_size: 512        # 字符数
+  chunk_overlap: 80
+
+retrieval:
+  vector_top_k: 8        # 向量召回条数
+  bm25_top_k: 8          # BM25 召回条数
+  rrf_k: 60              # RRF 融合平滑系数
+  fusion_top_n: 6        # 融合后保留条数
+  final_top_k: 4         # 送入 LLM 的条数
+  min_similarity: 0.30   # 低于该向量相似度且无关键词命中时拒答
+
+rerank:
+  enabled: false         # 打开需安装 FlagEmbedding（见 README 可选依赖）
+  model: BAAI/bge-reranker-v2-m3
+  top_n: 4
+
+rewrite:
+  enabled: true          # 多轮对话问题改写
+  max_history_turns: 3
+
+storage:
+  index_dir: storage/index
+  knowledge_dir: data/knowledge
+
+server:
+  host: 0.0.0.0
+  port: 8000

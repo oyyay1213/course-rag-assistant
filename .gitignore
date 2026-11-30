@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+storage/
+data/knowledge/
+.pytest_cache/
+evaluation/results.json
+.idea/
+.vscode/
+*.log
