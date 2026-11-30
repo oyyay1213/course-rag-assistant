@@ -50,7 +50,7 @@ RecursiveCharacterTextSplitter 分块
 ### 1. 安装
 
 ```bash
-git clone https://github.com/<your-name>/course-rag-assistant.git
+git clone https://github.com/oyyay1213/course-rag-assistant.git
 cd course-rag-assistant
 python -m venv .venv
 .venv\Scripts\activate        # Windows；Linux/macOS 用 source .venv/bin/activate
